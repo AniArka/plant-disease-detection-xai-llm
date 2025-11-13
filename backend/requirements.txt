@@ -1,0 +1,9 @@
+# requirements.txt
+fastapi
+uvicorn
+torch
+torchvision
+pillow
+python-multipart
+dotenv
+huggingface_hub

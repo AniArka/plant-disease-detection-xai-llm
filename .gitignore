@@ -1,0 +1,7 @@
+backend/.env
+backend/__pycache__
+Dataset
+temp
+frontend/.next
+frontend/node_modules
+__pycache__
