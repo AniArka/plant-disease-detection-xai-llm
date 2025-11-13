@@ -5,4 +5,4 @@ temp
 frontend/.next
 frontend/node_modules
 __pycache__
-backend/plant_disease_cnn_resnet (3).pth
+*.pth
